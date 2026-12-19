@@ -1,0 +1,25 @@
+# Local reports
+*.[pP][dD][fF]
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+*.[dD][oO][cC][mM]
+~$*
+
+# IDE, Flutter and Android local files
+.idea/
+*.iml
+.dart_tool/
+.widget_preview/
+.gradle/
+build/
+.dartServer/
+local.properties
+.ephemeral/
+ephemeral/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.jks
+*.keystore
+key.properties
+.env
+.env.*
